@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+
+
+#quadrado{
+    width: 500px;
+    height: 400px;
+    background-color: rgba(245, 245, 245, 0.40);
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 40px; /* Bordas totalmente arredondadas (estilo pílula) */
+    font-size: 15px;
+    box-shadow: inset 5px 5px 10px rgba(0,0,0,0.2); /* Sombra interna para efeito de profundidade */
+}
+
+body {
+    background-image: url('imagemfundo.jpeg');
+    font-family: "Bungee", sans-serif;
+}
+
+button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    border-radius: 10px;
+    padding: 2% 2%;
+    font-weight: bold;
+    height: 4%;
+    background-color: rgba(245, 245, 245,);
+}
+
+h1 {
+    color: greenyellow;
+}
